@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursos TBG_22</title>
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Overlay escuro para quando o menu abrir no mobile -->
+  <div class="overlay" id="overlay"></div>
+
+  <div class="app" id="app">
+    <!-- MENU LATERAL -->
+    <aside class="sidebar" id="sidebar">
+      <!-- Topo do menu -->
+      <div class="sidebar-top">
+        <div class="brand">
+          <div class="brand-badge">TBG_22</div>
+
+          <div class="brand-text">
+            <h1>Revisão de Interações</h1>
+            <p>Projeto base para aula</p>
+          </div>
+        </div>
+
+        <!-- Botão para fechar no mobile -->
+        <button class="icon-btn mobile-close-btn" id="closeSidebarBtn" aria-label="Fechar menu">
+          ×
+        </button>
+      </div>
+
+      <!-- Navegação simples -->
+      <nav class="sidebar-nav">
+        <a href="#heroSection" class="nav-link active">Início</a>
+        <a href="#cardsSection" class="nav-link">Cursos</a>
+        <!-- adicionar a ancora do faq -->
+        <a href="#faqSection" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="sidebar-section">
+        <h2>Trilha de Entrada</h2>
+
+        <ul>
+          <li>
+            <strong>Trilha 1:</strong>
+            <span>Programação e Desenvolvimento (Dev).</span>
+          </li>
+
+          <li>
+            <strong>Trilha 2:</strong>
+            <span>Tráfego Pago e Marketing Digital.</span>
+          </li>
+
+          <li>
+            <strong>Trilha 3:</strong>
+            <span>UX/UI Design, Arquitetura e Identidade.</span>
+          </li>
+
+          <li>
+            <strong>Trilha 4:</strong>
+            <span>Negócios, Alinhamento e Vendas (Briefing & Pitch).</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="tip-box">
+        <strong>Dica para a aula</strong>
+        <span>
+          Vocês poderão sempre utilizar estes recursos de forma reutilizável para suas aplicações.
+        </span>
+      </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="content" id="content">
+      <!-- TOPO DA PÁGINA -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="topbar-title-line">
+            <!-- Botão do menu -->
+            <button class="icon-btn menu-toggle" id="menuToggleBtn" aria-label="Abrir ou fechar menu">
+              ☰
+            </button>
+
+            <div>
+              <h2>Ecossistema Tech & Business: Da Ideia ao Lucro</h2>
+              <p>Não adianta apenas saber programar se você não sabe vender. E não adianta saber atrair clientes com
+                tráfego pago se o seu produto ou site não converte. Neste ecossistema, você fecha o ciclo completo:
+                aprende a criar a tecnologia, desenhar a experiência e dominar as estratégias que colocam dinheiro no
+                seu bolso
+              </p>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="btn btn-secondary" id="openGeneralModalBtn">Ver mais informações</button>
+        </div>
+      </header>
+
+      <!-- CARROSSEL / HERO -->
+      <section class="hero" id="heroSection">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-tag">Curso em destaque</span>
+
+            <h3 id="carouselTitle">Título do slide</h3>
+            <p id="carouselText">Descrição do slide.</p>
+
+            <div class="hero-controls">
+              <button class="btn btn-secondary" id="prevBtn">Anterior</button>
+              <button class="btn btn-primary" id="nextBtn">Próximo</button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img id="carouselImage" src="" alt="Imagem do carrossel" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PAINEL DE BUSCA E CARDS -->
+      <section class="panel" id="cardsSection">
+        <div class="panel-header">
+          <div>
+            <h3>Cursos Disponíveis</h3>
+            <p>Digite para encontrar o curso de seu interesse</p>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Buscar curso, por exemplo: Python" />
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <article class="card">
+            <img src="/img/Git e GitHub.jpg" alt="Código em uma tela" />
+
+            <div class="card-body">
+              <h4>Git e GitHub</h4>
+              <p>"Meu código sumiu", "Como trabalho em equipe?", "Não tenho portfólio para mostrar nas entrevistas."</p>
+
+              <p>Domine a ferramenta que diferencia amadores de profissionais. Aprenda a gerenciar versões, trabalhar em
+                equipe sem caos e transformar seu perfil do GitHub em um ímã de recrutadores.</p>
+
+              <p>Quem não está no GitHub, não existe para o mercado de tecnologia. Construa seu portfólio profissional
+                hoje.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/HTML & CSS.jpg" alt="Pessoa estudando programação" />
+
+            <div class="card-body">
+              <h4>HTML & CSS</h4>
+
+              <p>"Quero criar sites, mas não sei por onde começar", "Acho programação muito difícil."</p>
+
+              <p>O ponto de partida ideal para sua transição de carreira. Aprenda a estruturar (HTML) e estilizar (CSS)
+                páginas modernas do zero, de forma visual, prática e sem complicações.
+              </p>
+
+              <p>Aprenda a criar a estrutura visível da internet e dê o seu primeiro passo no mercado que mais cresce no
+                mundo.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/JavaScript.jpg" alt="Notebook aberto em mesa de trabalho" />
+
+            <div class="card-body">
+              <h4>JavaScript</h4>
+
+              <p>"Meus sites são estáticos e sem graça", "Sei fazer o layout, mas não sei criar funções funcionais."</p>
+
+              <p>Domine a linguagem de programação mais popular do planeta. Vá além das páginas estáticas e aprenda a
+                criar interatividade real: menus dinâmicos, animações, consumo de APIs e sistemas inteligentes.
+              </p>
+
+              <p>Deixe de apenas desenhar sites e comece a programar aplicações web de verdade com JavaScript.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Lógica de Programação com ChatGPT.jpg" alt="Circuitos e tecnologia" />
+
+            <div class="card-body">
+              <h4>Lógica de programação com ChatGPT</h4>
+
+              <p>"Fico travado na hora de pensar na lógica", "Demoro horas para resolver um bug simples."</p>
+
+              <p>Aprenda a programar 10x mais rápido usando a Inteligência Artificial a seu favor. Descubra como usar o
+                ChatGPT para estruturar pensamentos lógicos, criar algoritmos e acelerar seu aprendizado sem depender de
+                decoreba.
+              </p>
+
+              <p>Não lute contra a IA, use-a para se tornar um programador ultraprodutivo antes da concorrência.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <article class="card">
+            <img src="/img/Lógica de Programação Pro.jpg" alt="Código em uma tela" />
+
+            <div class="card-body">
+              <h4>Lógica de programação Pro</h4>
+
+              <p>"Consigo copiar código, mas não sei criar soluções do zero", "Reprovo em testes técnicos de empresas
+                grandes."</p>
+
+              <p>O curso que separa os "copiadores de código" dos verdadeiros engenheiros de software. Domine estruturas
+                de dados avançadas, padrões de arquitetura e otimização de algoritmos para passar em qualquer entrevista
+                técnica.
+              </p>
+
+              <p>Pense como um programador sênior. Domine a lógica por trás dos sistemas multimilionários.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Python.jpg" alt="Pessoa estudando programação" />
+
+            <div class="card-body">
+              <h4>Python</h4>
+
+              <p>"Quero trabalhar com IA e Ciência de Dados", "Preciso de uma linguagem poderosa, mas fácil de
+                aprender."</p>
+
+              <p>Aprenda Python, a linguagem líder em Inteligência Artificial, automação de tarefas e análise de dados.
+                Um curso focado na sintaxe limpa e no poder prático para você resolver problemas reais do mercado de
+                trabalho.
+              </p>
+
+              <p>Da automação de relatórios à Inteligência Artificial: domine a linguagem mais versátil e bem paga do
+                mercado.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Codificão Front-End de aplicações web.jpg" alt="Notebook aberto em mesa de trabalho" />
+
+            <div class="card-body">
+              <h4>Codificação Front-End de Aplicações Web</h4>
+
+              <p>"Já sei o básico, mas não sei como juntar tudo para criar um sistema de verdade."</p>
+
+              <p>O elo que faltava na sua formação. Junte HTML, CSS e JavaScript para construir a interface completa de
+                aplicações complexas (como dashboards, e-commerces e redes sociais), prontas para o mercado.
+              </p>
+
+              <p>Domine o Front-End de ponta a ponta e esteja pronto para assumir vagas de desenvolvedor júnior.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Landing Page para Tráfego Pago.jpg" alt="Circuitos e tecnologia" />
+
+            <div class="card-body">
+              <h4>Landing Page para Tráfego Pago</h4>
+
+              <p>"Estou investindo em anúncios, mas ninguém compra", "Minhas páginas demoram para carregar e perco
+                clientes."</p>
+
+              <p>Pare de rasgar dinheiro com anúncios que levam para sites ruins. Aprenda a criar Landing Pages de alta
+                conversão, focadas em psicologia de vendas, velocidade de carregamento e design persuasivo.
+              </p>
+
+              <p>Transforme cliques em clientes. Aprenda a construir páginas que vendem enquanto você dorme.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <article class="card">
+            <img src="/img/Tráfego Pago com Google Ads.jpg" alt="Código em uma tela" />
+
+            <div class="card-body">
+              <h4>Tráfego Pago com Google Ads</h4>
+
+              <p>"Minha empresa não aparece no Google", "Não sei como anunciar para quem já quer comprar meu produto."
+              </p>
+
+              <p>Apareça exatamente na hora em que o seu cliente está procurando pelo que você vende. Domine a maior
+                ferramenta de intenção de compra do mundo: crie campanhas de pesquisa, YouTube e redes de display
+                focadas no ROI.
+              </p>
+
+              <p>Pare de perseguir clientes. Aprenda a ser encontrado por quem já está com o cartão de crédito na mão.
+              </p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Tráfego Pago com Meta Ads.jpg" alt="Pessoa estudando programação" />
+
+            <div class="card-body">
+              <h4>Tráfego Pago com Meta Ads</h4>
+
+              <p>"Anuncio no Instagram e só ganho curtidas, nenhuma venda", "Não sei como achar meu público-alvo."</p>
+
+              <p>Domine o algoritmo do Facebook e Instagram. Aprenda a criar campanhas altamente segmentadas, usar o
+                Pixel de forma inteligente, fazer remarketing avassalador e escalar o faturamento de qualquer negócio.
+              </p>
+
+              <p>Transforme o feed do Instagram em uma fonte previsível de vendas e clientes para o seu negócio.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Arquitetura de Site.jpg" alt="Notebook aberto em mesa de trabalho" />
+
+            <div class="card-body">
+              <h4>Arquitetura de Site</h4>
+
+              <p>"Os usuários entram no meu site e saem sem entender nada", "Meus projetos de site parecem bagunçados."
+              </p>
+
+              <p>Antes do design e do código, vem a estratégia. Aprenda a planejar a jornada do usuário, criar
+                taxonomias lógicas e estruturar sites onde o cliente navega intuitivamente até o botão de compra.
+              </p>
+
+              <p>Nenhum design bonito salva um site confuso. Aprenda a desenhar a arquitetura de sites que convertem.
+              </p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Design Responsivo.jpg" alt="Circuitos e tecnologia" />
+
+            <div class="card-body">
+              <h4>Design Responsivo</h4>
+
+              <p>"Meu site fica lindo no computador, mas quebra todo no celular."</p>
+
+              <p>Mais de 70% dos acessos à internet vêm de dispositivos móveis. Domine as técnicas de CSS, Grid e
+                Flexbox para criar interfaces que se adaptam magicamente a Smart TVs, desktops, tablets e smartphones.
+              </p>
+
+              <p>Não perca mais nenhuma venda por causa de um site desconfigurado no celular. Crie experiências
+                perfeitas em qualquer tela.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <article class="card">
+            <img src="/img/Identidade Visual e cores.jpg" alt="Código em uma tela" />
+
+            <div class="card-body">
+              <h4>Identidade Visual e Cores</h4>
+
+              <p>"Meus designs parecem amadores", "Não sei como escolher cores que combinem ou que transmitam
+                profissionalismo."</p>
+
+              <p>O design profissional não é por acaso, é ciência. Descubra a psicologia das cores, teorias de
+                contraste, tipografia e como criar um Brand Guide (Manual de Marca) consistente que eleva o valor de
+                mercado de qualquer empresa.
+              </p>
+
+              <p>Deixe de ser um "criador de posts" e transforme-se em um Designer de Marcas valiosas.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Wireframes e protótipo.jpg" alt="Pessoa estudando programação" />
+
+            <div class="card-body">
+              <h4>Wireframes e Protótipo</h4>
+
+              <p>"Gasto muito tempo programando algo que o cliente desiste depois", "Não sei como apresentar o projeto
+                antes de codificar."</p>
+
+              <p>Economize meses de trabalho. Aprenda a criar rascunhos estruturais (wireframes) e protótipos
+                interativos e clicáveis (no Figma) para validar o aplicativo ou site com o cliente antes de escrever uma
+                única linha de código.
+              </p>
+
+              <p>Erre rápido, valide logo, lucre mais. Transforme ideias em protótipos interativos em poucos dias.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Imagem para web.jpg" alt="Notebook aberto em mesa de trabalho" />
+
+            <div class="card-body">
+              <h4>Imagem para Web</h4>
+
+              <p>"Meu site é pesado e demora para carregar", "As imagens do meu site ficam pixeladas ou sem qualidade."
+              </p>
+
+              <p>O segredo oculto do SEO e da conversão. Aprenda a otimizar, tratar e exportar imagens nos formatos do
+                futuro (WebP, AVIF), equilibrando compressão máxima com qualidade visual impecável para o Google amar o
+                seu site.
+              </p>
+
+              <p>Cada segundo de demora no seu site custa clientes. Aprenda a dominar a performance de imagens para a
+                web.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Briefing na Prática.jpg" alt="Circuitos e tecnologia" />
+
+            <div class="card-body">
+              <h4>Briefing na Prática</h4>
+
+              <p>"O cliente sempre pede alterações infinitas", "Entreguei o projeto e o cliente disse que não era o que
+                ele queria."</p>
+
+              <p>O fim do retrabalho. Aprenda o método passo a passo para extrair as informações certas do cliente logo
+                na primeira reunião, blindando seu contrato e garantindo prazos e entregas sem estresse.
+              </p>
+
+              <p>Projetos lucrativos começam com perguntas inteligentes. Domine o briefing e elimine as alterações
+                infinitas.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <article class="card">
+            <img src="/img/Briefing.jpg" alt="Código em uma tela" />
+
+            <div class="card-body">
+              <h4>Briefing</h4>
+
+              <p>"Tenho vergonha ou não sei o que falar na primeira reunião com o cliente", "Sinto que o cliente não
+                confia na minha autoridade."</p>
+
+              <p>Desenvolva a habilidade de comunicação que os técnicos ignoram. Aprenda a conduzir reuniões comerciais
+                diagnósticas, entender os objetivos de negócios do cliente e se posicionar como um consultor
+                estratégico, não um mero executor.
+              </p>
+
+              <p>Quem domina o briefing, domina o fechamento do contrato. Aprenda a ouvir para vender mais caro.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Briefing_mercado.jpg" alt="Pessoa estudando programação" />
+
+            <div class="card-body">
+              <h4>Briefing Mercado</h4>
+
+              <p>"Meus clientes acham meus serviços caros", "Não sei como diferenciar meu produto da concorrência
+                barata."</p>
+
+              <p>Vá além do óbvio. Aprenda a fazer um diagnóstico profundo de mercado, analisando concorrentes,
+                tendências de consumo e lacunas do setor para entregar soluções que o cliente reconhece o valor
+                imediatamente.
+              </p>
+
+              <p>Pare de competir por preço. Aprenda a criar briefings baseados em dados de mercado e cobre o quanto
+                você realmente vale.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Pitch.jpg" alt="Notebook aberto em mesa de trabalho" />
+
+            <div class="card-body">
+              <h4>Pitch</h4>
+
+              <p>"Meu projeto é ótimo, mas não consigo investidores ou aprovação da diretoria", "Fico nervoso na hora de
+                apresentar minhas ideias."</p>
+
+              <p>Domine a arte da apresentação de alto impacto. Aprenda a estruturar um Pitch de vendas poderoso de 3, 5
+                ou 10 minutos, usando gatilhos mentais, dados financeiros e storytelling para convencer clientes, chefes
+                ou investidores.
+              </p>
+
+              <p>Uma ideia brilhante sem uma boa apresentação não vale nada. Aprenda o Pitch que fecha negócios
+                milionários.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="/img/Lógica de programação e javascript basico.jpg" alt="Circuitos e tecnologia" />
+
+            <div class="card-body">
+              <h4>Lógica de Programação e JavaScript Básico</h4>
+
+              <p>"Nunca digitei uma linha de código na vida", "Tenho medo de não levar jeito para exatas."</p>
+
+              <p>O curso mais acolhedor da internet para quem está saindo do absoluto zero. Sem termos técnicos
+                difíceis, você aprenderá a lógica do pensamento computacional criando seus primeiros comandos práticos
+                em JavaScript.
+              </p>
+
+              <p>O caminho mais simples e didático para você entrar no mundo da tecnologia.</p>
+
+              <div class="bnt-buttons">
+                <button class="btn btn-primary open-card-modal">Ver detalhes</button>
+                <button class="btn btn-secondary">Adquirir o curso</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" id="emptyState">
+          Nenhum card foi encontrado para essa busca.
+        </div>
+      </section>
+
+      <!-- PERGUNTAS FREQUENTES -->
+      <section class="panel faq-section" id="faqSection">
+        <div class="panel-header">
+          <div>
+            <h3>Perguntas Frequentes</h3>
+            <p>Clique nas perguntas para ver as respostas.</p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              O que é manipulação de DOM?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>É a forma como o JavaScript interage com o HTML, permitindo alterar textos, estilos, adicionar ou
+                remover elementos da página dinamicamente.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Como funcionam os eventos?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Eventos são ações do usuário (como cliques, digitação ou rolagem). Usamos métodos como
+                <code>addEventListener</code> para "ouvir" e reagir a essas ações.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Para que serve o let e const?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>São formas de declarar variáveis no JavaScript moderno. O <code>let</code> permite reatribuir valores,
+                enquanto o <code>const</code> cria uma variável com valor constante que não pode ser reatribuída.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle">Título do modal</h3>
+        <button class="close-btn" id="closeModalBtn" aria-label="Fechar modal">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="modalText">Texto do modal.</div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="closeModalFooterBtn">Fechar</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
