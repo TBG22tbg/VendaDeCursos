@@ -367,20 +367,20 @@ const slides = [
   {
     image:
       "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80",
-    title: "Revisão prática com JavaScript",
-    text: "Um exemplo simples para trabalhar com eventos, funções, arrays e manipulação do DOM."
+    title: "Python",
+    text: "Uma linguagem de programação versátil, simples de aprender e amplamente utilizada em desenvolvimento web, automação, análise de dados, inteligência artificial e ciência de dados. É uma das linguagens mais requisitadas pelo mercado de tecnologia."
   },
   {
     image:
       "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80",
-    title: "Código que pode ser reaproveitado",
-    text: "A estrutura visual e as interações podem servir de base para portfólios, dashboards e páginas institucionais."
+    title: "JavaScript",
+    text: "Principal linguagem para desenvolvimento web, utilizada para criar páginas interativas e aplicações modernas. Também pode ser usada no back-end com Node.js, tornando possível desenvolver soluções completas com uma única linguagem."
   },
   {
     image:
       "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=1400&q=80",
-    title: "Construção por etapas em sala de aula",
-    text: "Podemos desenvolver cada recurso separadamente e depois integrar tudo no mesmo projeto."
+    title: "Lógica de programação Pro",
+    text: "A base do desenvolvimento de software. Ela ensina a criar algoritmos, resolver problemas de forma estruturada e desenvolver soluções eficientes em qualquer linguagem de programação."
   }
 ];
 
